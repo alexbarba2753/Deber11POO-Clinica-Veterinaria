@@ -1,0 +1,218 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "Módulo predeterminado",
+    "description": "",
+    "version": "1.0.0"
+  },
+  "tags": [
+    {
+      "name": "Clínica Veterinaria"
+    }
+  ],
+  "paths": {
+    "/mascotasResponseEntity": {
+      "get": {
+        "summary": "/mascotas",
+        "deprecated": false,
+        "description": "",
+        "tags": [
+          "Clínica Veterinaria"
+        ],
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {}
+                },
+                "example": [
+                  {
+                    "id": 1,
+                    "nombre": "Firulais",
+                    "especie": "Perro",
+                    "fechaNacimiento": "2018-05-10",
+                    "propietario": "Juan Perez"
+                  },
+                  {
+                    "id": 2,
+                    "nombre": "Michi",
+                    "especie": "Gato",
+                    "fechaNacimiento": "2019-08-22",
+                    "propietario": "Ana Gomez"
+                  },
+                  {
+                    "id": 3,
+                    "nombre": "Nemo",
+                    "especie": "Pez",
+                    "fechaNacimiento": "2020-11-15",
+                    "propietario": "Carlos Ruiz"
+                  },
+                  {
+                    "id": 4,
+                    "nombre": "Toby",
+                    "especie": "Perro",
+                    "fechaNacimiento": "2017-03-30",
+                    "propietario": "Laura Martinez"
+                  },
+                  {
+                    "id": 5,
+                    "nombre": "Luna",
+                    "especie": "Gato",
+                    "fechaNacimiento": "2021-01-05",
+                    "propietario": "Miguel Torres"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/mascotas/2": {
+      "get": {
+        "summary": "/mascotas/{id}",
+        "deprecated": false,
+        "description": "",
+        "tags": [
+          "Clínica Veterinaria"
+        ],
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {}
+                },
+                "example": {
+                  "id": 2,
+                  "nombre": "Michi",
+                  "especie": "Gato",
+                  "fechaNacimiento": "2019-08-22",
+                  "propietario": "Ana Gomez"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/mascotas/menores": {
+      "get": {
+        "summary": "/mascotas/menores?",
+        "deprecated": false,
+        "description": "",
+        "tags": [
+          "Clínica Veterinaria"
+        ],
+        "parameters": [
+          {
+            "name": "edad",
+            "in": "query",
+            "description": "",
+            "required": false,
+            "example": "4",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {}
+                },
+                "example": [
+                  {
+                    "id": 1,
+                    "nombre": "Firulais",
+                    "especie": "Perro",
+                    "fechaNacimiento": "2024-05-10",
+                    "propietario": "Juan Perez"
+                  },
+                  {
+                    "id": 5,
+                    "nombre": "Luna",
+                    "especie": "Gato",
+                    "fechaNacimiento": "2023-01-05",
+                    "propietario": "Miguel Torres"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/mascotasCrearResponseEntity": {
+      "post": {
+        "summary": "/mascotasResponseEntity",
+        "deprecated": false,
+        "description": "",
+        "tags": [
+          "Clínica Veterinaria"
+        ],
+        "parameters": [],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {}
+              },
+              "example": {
+                "id": 6,
+                "nombre": "Muñeca",
+                "especie": "Perro",
+                "fechaNacimiento": "2020-07-01",
+                "propietario": "Mateo Barba"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {}
+                },
+                "example": {
+                  "id": 6,
+                  "nombre": "Muñeca",
+                  "especie": "Perro",
+                  "fechaNacimiento": "2025-07-01",
+                  "propietario": "Mateo Barba"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    }
+  },
+  "components": {
+    "schemas": {},
+    "responses": {},
+    "securitySchemes": {}
+  },
+  "servers": [],
+  "security": []
+}
